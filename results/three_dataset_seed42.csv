@@ -1,0 +1,50 @@
+Architecture,Optimizer,Coreset,EUROSAT,BloodMNIST,CIFAR-10
+resnet18,AMH (novel),100%,88,85.06,66.1
+resnet18,Adam,100%,87.59,93.1,82.95
+resnet18,SGD+Momentum,100%,83.93,93.54,80.75
+resnet18,MiniBatch-bs8,100%,83.37,93.22,80.83
+resnet18,MiniBatch-bs16,100%,83.63,88.25,80.29
+resnet18,MiniBatch-bs32,100%,84.74,91.87,77.82
+resnet18,MiniBatch-bs64,100%,84.04,93.01,71.99
+resnet18,MiniBatch-bs128,100%,80.96,91.52,72.25
+resnet18,VanillaGD,100%,53.78,68.69,11.26
+resnet18,AMH (novel),25%,77.74,67.93,61.12
+resnet18,Adam,25%,77.85,70.42,72.92
+resnet18,SGD+Momentum,25%,75.48,86.79,69.65
+resnet18,MiniBatch-bs8,25%,71.04,83.13,22.52
+resnet18,MiniBatch-bs16,25%,73.11,89.54,18.53
+resnet18,MiniBatch-bs32,25%,74.93,85.38,60.77
+resnet18,MiniBatch-bs64,25%,73.22,85.59,61.59
+resnet18,MiniBatch-bs128,25%,66.52,86.61,56.16
+resnet18,AMH (novel),5%,65.07,76.35,46.96
+resnet18,Adam,5%,65.19,42.79,52.01
+resnet18,SGD+Momentum,5%,61.59,75.56,51.36
+resnet18,MiniBatch-bs8,5%,61.33,72.05,23.1
+resnet18,MiniBatch-bs16,5%,63.11,73.69,51.09
+resnet18,MiniBatch-bs32,5%,63.66,71.76,47.42
+resnet18,MiniBatch-bs64,5%,64.44,69.01,42.86
+resnet18,MiniBatch-bs128,5%,62.93,76.41,44
+efficientnet_b0,AMH (novel),100%,90.04,88.98,44.69
+efficientnet_b0,Adam,100%,90.85,40.43,71.39
+efficientnet_b0,SGD+Momentum,100%,86.85,93.66,75.19
+efficientnet_b0,MiniBatch-bs8,100%,85.67,93.42,68.49
+efficientnet_b0,MiniBatch-bs16,100%,88.96,91.23,72.24
+efficientnet_b0,MiniBatch-bs32,100%,87.33,93.92,73.86
+efficientnet_b0,MiniBatch-bs64,100%,89.59,91.79,68.03
+efficientnet_b0,MiniBatch-bs128,100%,87.3,91.79,66.16
+efficientnet_b0,AMH (novel),25%,76.37,80.8,
+efficientnet_b0,Adam,25%,74,63.29,41.48
+efficientnet_b0,SGD+Momentum,25%,71.74,87.72,62.98
+efficientnet_b0,MiniBatch-bs8,25%,73.26,87.05,63.68
+efficientnet_b0,MiniBatch-bs16,25%,71,87.31,16.63
+efficientnet_b0,MiniBatch-bs32,25%,72.81,79.13,12.28
+efficientnet_b0,MiniBatch-bs64,25%,71.26,86.44,55.99
+efficientnet_b0,MiniBatch-bs128,25%,67.19,82.46,52.58
+efficientnet_b0,AMH (novel),5%,57.3,50.83,
+efficientnet_b0,Adam,5%,54.11,36.89,10.09
+efficientnet_b0,SGD+Momentum,5%,56.74,73.25,42.18
+efficientnet_b0,MiniBatch-bs8,5%,44.89,64.6,40.49
+efficientnet_b0,MiniBatch-bs16,5%,51.48,74.13,12.1
+efficientnet_b0,MiniBatch-bs32,5%,60.74,74.22,39.75
+efficientnet_b0,MiniBatch-bs64,5%,60.3,72.87,38.98
+efficientnet_b0,MiniBatch-bs128,5%,50.63,67.23,31.7
